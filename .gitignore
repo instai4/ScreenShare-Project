@@ -1,0 +1,13 @@
+# Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Python
+__pycache__/
+*.h264
+capture.h264
+venv/
+.vscode/

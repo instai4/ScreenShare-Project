@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScreenShare</string>
+    <string name="accessibility_description">Allows remote control of the phone screen from a connected laptop.</string>
+</resources>
